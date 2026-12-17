@@ -1,0 +1,6 @@
+langchain
+langchain-groq>=0.1.0
+python-dotenv>=1.0.0
+pydantic
+langgraph
+streamlit>=1.51.0
